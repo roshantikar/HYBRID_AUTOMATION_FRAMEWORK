@@ -45,7 +45,7 @@ public class LandingPageTestCase extends BaseClass {
         lp.isRegisterClickable();
         Assert.assertEquals(
             driver.getCurrentUrl(),
-            "https://javabykiran.in/other/cc/Register"
+            "https://javabykiran.in/other/CC/register"
         );
     }
 
